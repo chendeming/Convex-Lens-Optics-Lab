@@ -1,0 +1,5 @@
+{
+  "name": "Convex Lens Optics Lab",
+  "description": "展示凸透镜成像原理、光线追踪及成像规律的交互式物理仿真实验。",
+  "requestFramePermissions": []
+}
